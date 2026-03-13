@@ -15,7 +15,7 @@ A Claude Code skill that generates a [user story map](https://www.nngroup.com/ar
 ```bash
 mkdir -p ~/.claude/skills/story-map
 curl -o ~/.claude/skills/story-map/SKILL.md \
-  https://raw.githubusercontent.com/seanrockwood/claude-story-map-skill/main/SKILL.md
+  https://raw.githubusercontent.com/sfrockwood/claude-story-map-skill/main/SKILL.md
 ```
 
 Or manually: copy `SKILL.md` into `~/.claude/skills/story-map/SKILL.md`.
@@ -59,3 +59,7 @@ This format is designed to map directly to the FigJam layout:
 ## Why screenshots + code
 
 Screenshots tell you what the user sees and how the UI is weighted. Code tells you what's actually implemented — permission gates, data limits, behaviors with no visible UI. The skill uses both and won't skip either.
+
+## Related
+
+- [figjam-story-map-plugin](https://github.com/sfrockwood/figjam-story-map-plugin) — FigJam plugin that converts the markdown output into stickies *(coming soon)*
